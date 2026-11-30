@@ -11,7 +11,7 @@ def validate_samples(df):
     if missing_cols:
         raise ValueError(f"samples.tsv is missing columns: {sorted(missing_cols)}")
     errors = []
-     duplicates = df.loc[df["sample"].duplicated(), "sample"].tolist()
+    duplicates = df.loc[df["sample"].duplicated(), "sample"].tolist()
     if duplicates:
         errors.append(f"Duplicate sample names: {duplicates}")
     for _,row in df.iterrows():

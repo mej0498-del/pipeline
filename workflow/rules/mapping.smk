@@ -50,7 +50,7 @@ rule mark_duplicates:
     input:
         "results/mapped/{sample}.mapped.bam"
     output:
-        bam="results/mapped/{sample}.mdup.bam"
+        bam="results/mapped/{sample}.mdup.bam",
         metrics="results/mapped/{sample}.mdup.metrics.txt"
     params:
         mem_gb=config.get("gatk", {}).get("mem_gb", 18)
