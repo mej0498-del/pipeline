@@ -1,4 +1,4 @@
-samples: sample.tsv
+samples: samples.tsv
 reference: "resources/reference.fasta"
 
 # You can add extra options passed straight to fastp and bwa
