@@ -18,7 +18,7 @@ def validate_samples(df):
         name = row["sample"]
         if not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
             errors.append(f"{name}: use only letters, numbers, _ . -")
-        if row["read_type"] not in "short":
+        if row["read_type"] != "short":
             errors.append(f"{name}: read_type must be 'short'")
         if not row["r1"] or not Path(row["r1"]).exists():
             errors.append(f"{name}: r1 not found ({row['r1']})")

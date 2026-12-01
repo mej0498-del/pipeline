@@ -13,3 +13,4 @@ rule all:
         expand("results/mapped/{sample}.mdup.bam.bai", sample=SAMPLES),
         expand("results/coverage/{sample}.slidingwindow.tab", sample=SAMPLES),
         expand("results/variants/{sample}.g.vcf.gz", sample=SAMPLES),
+        expand("results/variants/cohort.{vartype}.filtered.vcf.gz", vartype=["SNP", "INDEL"]),
